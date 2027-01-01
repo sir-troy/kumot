@@ -3,6 +3,13 @@ window.USEFUL_VERSION_LOG = {
   "app": "Kumot",
   "entries": [
     {
+      "version": "1.1",
+      "date": "2027-01-01",
+      "notes": [
+        "Kumot for Windows and Mac: the same player in its own window, and it opens videos straight from your folders"
+      ]
+    },
+    {
       "version": "1.0",
       "date": "2026-12-25",
       "notes": [

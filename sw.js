@@ -1,5 +1,5 @@
 // Keeps a copy of the player itself so it opens without internet. Your videos never pass through here.
-const C='kumot-8',F=['./','index.html','manifest.webmanifest','icon.svg','logo.svg','version-log.js','ui-local.css?f=Instrument+Serif','useful-indeed/footer.css','useful-indeed/badge.js','useful-indeed/logo.svg','fonts/instrument-serif-latin-400-italic.woff2','fonts/ibm-plex-mono-latin-400-normal.woff2'];
+const C='kumot-10',F=['./','index.html','manifest.webmanifest','icon.svg','logo.svg','version-log.js','ui-local.css?f=Instrument+Serif','useful-indeed/footer.css','useful-indeed/badge.js','useful-indeed/logo.svg','fonts/instrument-serif-latin-400-italic.woff2','fonts/ibm-plex-mono-latin-400-normal.woff2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('kumot-')&&n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
